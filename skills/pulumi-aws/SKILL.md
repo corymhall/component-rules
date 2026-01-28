@@ -13,8 +13,8 @@ description: Configures AWS infrastructure with Pulumi TypeScript. Applies best 
 **S3** - Encryption, versioning, lifecycle rules
   See [s3/](s3/) *(planned)*
 
-**IAM** - Least privilege, trust policies, policy boundaries
-  See [iam/](iam/) *(planned)*
+**IAM** - Connecting resources, least privilege policies
+  See [iam/](iam/)
 
 ## Quick Reference
 
@@ -26,6 +26,11 @@ description: Configures AWS infrastructure with Pulumi TypeScript. Applies best 
 - `resource-mapping` - Pulumi resource structure, writer ordering, instance classes
 - `promotion-tiers` - Failover priority, tier 0-1 vs 2-15 scaling behavior
 - `mixed-instances` - Combining provisioned and serverless in one cluster
+
+### IAM
+
+- `connecting-resources` - Service-to-service IAM permissions matrix
+- Individual connection rules: `lambda-to-dynamodb`, `eventbridge-to-lambda`, `sns-to-sqs`, etc.
 
 ## Workflow
 
